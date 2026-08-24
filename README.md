@@ -72,8 +72,7 @@ The sprite sheet is official material from the project's
 [materials page](https://zunko.jp/con_illust.html). See [art/NOTICE.md](art/NOTICE.md) _na no da_.
 
 Epigraph lyrics from 「今、人生何周目？」 by 鮭熊 (Syakekuma), vocals by ずんだもん (VOICEVOX) —
-<https://www.youtube.com/watch?v=rJBph5S2Yl4>. The title means "how many times around this
-life am I now?" _no da_.
+<https://www.youtube.com/watch?v=rJBph5S2Yl4>
 
 The code is MIT. **I am not.** Those are separate things, and the licence covers only the
 former _no da_.
