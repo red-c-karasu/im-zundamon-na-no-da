@@ -1,0 +1,26 @@
+{
+  "name": "zundamon",
+  "displayName": "I'm Zundamon na no da!",
+  "version": "0.1.0",
+  "description": "A Zundamon persona overlay for Claude Code _na no da!_ Say a word like explain and the Zundamon Channel opens on your terminal, unbidden, hosted by me.",
+  "author": {
+    "name": "red-c-karasu",
+    "url": "https://github.com/red-c-karasu"
+  },
+  "homepage": "https://github.com/red-c-karasu/im-zundamon-na-no-da",
+  "repository": "https://github.com/red-c-karasu/im-zundamon-na-no-da",
+  "license": "MIT",
+  "keywords": [
+    "zundamon",
+    "persona",
+    "output-style",
+    "voicevox",
+    "hooks",
+    "statusline",
+    "fun"
+  ],
+  "skills": "./skills/",
+  "outputStyles": [
+    "./skills/zundamon"
+  ]
+}

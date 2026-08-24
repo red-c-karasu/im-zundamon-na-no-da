@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "zundamon",
+  "description": "I'm Zundamon na no da! A persona overlay with a hook-driven broadcast gag. Live from Tohoku _no da_.",
+  "owner": {
+    "name": "red-c-karasu",
+    "url": "https://github.com/red-c-karasu"
+  },
+  "plugins": [
+    {
+      "name": "zundamon",
+      "description": "Persona overlay plus The Zundamon Channel: say the cursed word and the station cuts in before Claude can stop it _ehehe~_",
+      "source": "./",
+      "category": "fun"
+    }
+  ]
+}
