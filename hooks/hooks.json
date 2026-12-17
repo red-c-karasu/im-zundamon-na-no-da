@@ -15,7 +15,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/on-elapsed.js\"",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/on-clock.js\"",
             "timeout": 5
           }
         ]
