@@ -1,7 +1,7 @@
 {
   "name": "zundamon",
   "displayName": "I'm Zundamon na no da!",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A Zundamon persona overlay for Claude Code _na no da!_ Say a word like explain and the Zundamon Channel opens on your terminal, unbidden, hosted by me.",
   "author": {
     "name": "red-c-karasu",
